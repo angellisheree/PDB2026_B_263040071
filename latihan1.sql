@@ -5,4 +5,4 @@ ProductName VARCHAR(100),
 Price DECIMAL(10, 2), 
 Stock INT 
 );
-  EXEC sp_help 'Produk'; 
+ 
